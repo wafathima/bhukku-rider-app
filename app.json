@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "BhukkuAdmin",
-    "slug": "BhukkuAdmin",
+    "name": "Bhukku Rider App",
+    "slug": "bhukku-rider-app",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "bhukkuadmin",
+    "scheme": "bhukkurider",
     "userInterfaceStyle": "automatic",
     "ios": {
       "icon": "./assets/expo.icon"
